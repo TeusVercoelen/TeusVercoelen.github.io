@@ -21,7 +21,7 @@ Voor mijn afstudeerthesis heb ik een experimentele opstelling en methode ontwikk
 Na mijn afsturen heb ik een tijdelijke baan als onderzoeker aan het WindThrust onderzoeks programma aangeboden gekregen van mijn thesisbegeleider. Hier heb ik van juni tot september 2026 gewerkt aan de ontwikkeling van een <i>active grid</i>, die wanneer deze af is gebruikt gaat worden in een windtunnel om omstandigheden te creeëren die gebruikt kan worden voor onderzoek naar windondersteunde scheepsvoortstuwing.
 
 ## Hobbies
-Ik vind het leuk om dingen te maken. Een van mijn favoriete hobbies is coderen in Python. Dit gebruik ik vaak om natuurkunde, wiskunde en data te visualizeren en animeren. Af en toe maak ik ook dingen in de fysieke wereld, met hout bijvoorbeeld. Deze website heb ik gemaakt als portfolio van de dingen waar ik aan gewerkt heb. Ik nodig je uit om naar [mij projecten]({{ '/nl/projects' | relative_url }}) te kijken!
+Ik vind het leuk om dingen te maken. Een van mijn favoriete hobbies is coderen in Python. Dit gebruik ik vaak om natuurkunde, wiskunde en data te visualizeren en animeren. Af en toe maak ik ook dingen in de fysieke wereld, met hout bijvoorbeeld. Deze website heb ik gemaakt als portfolio van de dingen waar ik aan gewerkt heb. Ik nodig je uit om naar [mijn projecten]({{ '/nl/projects' | relative_url }}) te kijken!
 
 Naast dingen maken houd ik ook erg van zeilen. Ik heb dit mijn hele leven gedaan, vooral in Nederland, maar ook in Spanje op de balearische zee en in Griekenland op de Egeische zee.
 

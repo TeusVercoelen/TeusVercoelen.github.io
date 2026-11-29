@@ -10,7 +10,7 @@ classes: wide
 
 Welcome to my website!
 
-Here you'll find an overview of my projects, interests and a little bit about me.
+Here you'll find an overview of [my projects]({{ '/en/projects' | relative_url }}) and a bit of information [about me]({{ '/en/about' | relative_url }}).
 
 >
 

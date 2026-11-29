@@ -10,7 +10,7 @@ classes: wide
 
 Welkom op mijn website!
 
-Hier vind je een overzicht van mijn projecten, interesses en wat informatie over mij.
+Hier vind je een overzicht van [mijn projecten]({{ '/nl/projects' | relative_url }}) en wat informatie [over mij]({{ '/nl/about' | relative_url }}).
 
 >
 
