@@ -16,7 +16,7 @@ started: 2024-07-01
 order: 1
 ---
 
-<span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling en alleen beschikbaar in het engels.</i>&#93;</span>
+<span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling en alleen beschikbaar in het Engels.</i>&#93;</span>
 
 
 Back in 2024, after building a [model trebuchet]({{ '/nl/projects/project-06/#model-trebuchet' | relative_url }}) using rough guidelines I'd found on the internet, I wondered what the ideal shape of a basic trebuchet is. I started working on this trebuchet simulation in Python. This simulation can be used with a genetic optimization algorithm from [pyMOO](https://pymoo.org/) to optimize certain parameters of the model. 

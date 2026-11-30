@@ -15,7 +15,7 @@ started: 2023-07-01
 order: 2
 ---
 
-<span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling en alleen beschikbaar in het engels.</i>&#93;</span>
+<span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling en alleen beschikbaar in het Engels.</i>&#93;</span>
 
 I designed these puzzles back in 2023 for my girlfriend, whose name translates to 'Daisy'. 
 

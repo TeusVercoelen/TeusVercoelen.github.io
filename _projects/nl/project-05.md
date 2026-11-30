@@ -14,10 +14,10 @@ permalink: /nl/projects/project-05/
 author_profile: true
 classes: wide
 started: 2021-08-01
-order: 4
+order: 3
 ---
 
-<span style="color:#999999">&#91;<i>Deze pagina is alleen beschikbaar in het engels.</i>&#93;</span>
+<span style="color:#999999">&#91;<i>Deze pagina is alleen beschikbaar in het Engels.</i>&#93;</span>
 
 For this project, an algorithm was written to recreate simple images using fixed points on a frame and yarn suspended between them. This algorithm functions as follows:
 
@@ -57,3 +57,5 @@ Using this algorithm, a list of instructions was constructed for threading a pie
   <img src="/assets/images/img-05-2.webp"
        style="width: 72.4%; height: 100%; object-fit: contain;">
 </div>
+
+More woodworking project can be found [here]({{ '/nl/projects/project-06' | relative_url }}).

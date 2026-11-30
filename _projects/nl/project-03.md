@@ -1,6 +1,6 @@
 ---
 title: "Navier-Stokes oplosser in Python"
-description: "Numerieke stromingsleer met Python, toegepast op een twee-dimensional stroming."
+description: "Numerieke stromingsleer met Python, toegepast op een twee-dimensionale stroming."
 tags:
   - Python
   - Fluid dynamics
@@ -13,7 +13,7 @@ permalink: /nl/projects/project-03/
 author_profile: true
 classes: wide
 started: 2024-06-01
-order: 5
+order: 6
 ---
 
 <span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling.</i>&#93;</span>
