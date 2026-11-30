@@ -1,0 +1,29 @@
+<div class="image-row" style="--image-max-height: {{ include.max_height | default: '300px' }};">
+    {% assign images = include.images | split: "," %}
+
+    {% for image in images %}
+        <img src="{{ image | strip | relative_url }}" alt="">
+    {% endfor %}
+</div>
+
+<style>
+    .image-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 1em;
+        max-width: 100%;
+    }
+
+    .image-row img {
+        display: block;
+        flex: 0 1 auto;
+        min-width: 0;
+        max-width: 100%;
+        max-height: var(--image-max-height);
+        width: auto;
+        height: auto;
+        object-fit: contain;
+    }
+</style>

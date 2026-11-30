@@ -115,12 +115,12 @@ analytics:
 # Site Author
 author:
   name             : "Ir. Teus Vercoelen"
-  avatar           : "/assets/images/profile.jpg"
+  avatar           : "/assets/images/profile.webp"
   bio              : "A creative mind with a background in research and engineering."
   location         : "The Hague, The Netherlands"
-  job_title        : "Researcher"
+  job_title        : # "Researcher"
   employer         : 
-  institution      : "Delft University of Technology"
+  institution      : # "Delft University of Technology"
   email            :
   # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
   links:

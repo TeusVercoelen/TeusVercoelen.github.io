@@ -49,9 +49,9 @@ Using this algorithm, a list of instructions was constructed for threading a pie
   align-items: stretch;
   margin-top: -1em;
 ">
-  <img src="/assets/images/img-05-1.jpg"
+  <img src="/assets/images/img-05-1.webp"
        style="width: 27.6%; height: 100%; object-fit: contain;">
 
-  <img src="/assets/images/img-05-2.jpg"
+  <img src="/assets/images/img-05-2.webp"
        style="width: 72.4%; height: 100%; object-fit: contain;">
 </div>

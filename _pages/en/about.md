@@ -25,7 +25,7 @@ I like to make stuff. One of my favorite things to do is coding in Python, which
 
 I also enjoy sailing which I've done all of my life, mostly in the Netherlands but also in Spain on the Balaeric sea and in Greece on the Eagean. 
 
-<img src="{{ '/assets/images/sailing.png' | relative_url }}"
+<img src="{{ '/assets/images/sailing.webp' | relative_url }}"
      alt="Sailing in Greece"
      style="display: block; max-width: 400px; width: 100%; height: auto;">
 
