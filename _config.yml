@@ -201,6 +201,10 @@ exclude:
   - Rakefile
   - README
   - tmp
+  - manual
+  - todo
+  - drafts
+  - images_original
   - /docs # ignore Minimal Mistakes /docs
   - /test # ignore Minimal Mistakes /test
 keep_files:
