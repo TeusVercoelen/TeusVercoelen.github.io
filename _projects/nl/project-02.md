@@ -13,7 +13,7 @@ permalink: /nl/projects/project-02/
 author_profile: true
 classes: wide
 started: 2026-10-01
-order: 5
+order: 7
 ---
 
 <span style="color:#999999">&#91;<i>Deze pagina is nog in ontwikkeling.</i>&#93;</span>
