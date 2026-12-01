@@ -10,7 +10,7 @@ lang: nl
 Heb je vragen, opmerkingen of suggesties? Neem gerust contact met me op via onderstaand formulier. Ik neem zo snel mogelijk contact met je op.
 
 <form class="contact-form"
-      action="https://formspree.io/f/YOUR_FORM_ID"
+      action="https://formspree.io/f/xzernbgw"
       method="POST">
 
   <div class="form-group">

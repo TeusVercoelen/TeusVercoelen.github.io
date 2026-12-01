@@ -11,7 +11,7 @@ permalink: /nl/projects/project-06/
 author_profile: true
 classes: wide
 started: 2021-04-28
-order: 3
+order: 4
 ---
 
 <span style="color:#999999">&#91;<i>Deze pagina is alleen beschikbaar in het Engels.</i>&#93;</span>
