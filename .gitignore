@@ -1,10 +1,3 @@
-# Website manual, todo and drafts
-manual.md
-todo.md
-drafts
-images_original
-localhost.sh
-
 # Vim
 *~
 *.sw[p_]
@@ -36,3 +29,10 @@ codekit-config.json
 .sass-cache
 _asset_bundler_cache
 _site
+
+# Miscellanious
+manual.md
+todo.md
+drafts
+images_original
+localhost.sh
